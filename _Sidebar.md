@@ -9,7 +9,7 @@
   Connection diagrams for ESP32 and modules.
 - **[Firmware Upload Guide](Firmware-Upload)**  
   Upload firmware via OTA, Flash Tool, or Arduino IDE.
-- **[Contributing](Contributing)**  
+- **[Contributing](Contribute)**  
   How to contribute to the project.
 
 ---
