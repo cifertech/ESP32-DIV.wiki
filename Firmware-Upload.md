@@ -60,12 +60,14 @@ Use the Espressif Flash Download Tool to upload firmware via USB. This is great 
 - ESP32-DIV with USB-C/micro-USB port.
 - Computer (Windows, macOS, Linux).
 - USB cable.
-- `.bin` firmware file from the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV).
+- `.bin` firmware file from the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV/tree/main/Pre-compiled%20Bin).
+- `.partitions` firmware file from the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV/tree/main/Flash%20File).
 - [Espressif Flash Download Tool](https://www.espressif.com/en/support/download/other-tools).
 
 ### Steps
 1. **Prepare the Firmware File**:
-   - Download the `.bin` file from the repository and save it (e.g., `C:\ESP32-DIV\firmware.bin`).
+   - Download the `.bin` file from the repository.
+   - Download the `.partitions` file from the repository.
 
 2. **Install the Flash Download Tool**:
    - Download and install the tool. Run as administrator on Windows.
@@ -101,7 +103,7 @@ Compile and upload the ESP32-DIV sketch for customization. This method requires 
 - ESP32-DIV with USB-C/micro-USB port.
 - Computer with [Arduino IDE](https://www.arduino.cc/en/software) (2.x or 1.8.x).
 - USB cable.
-- ESP32-DIV sketch, library ZIP, and `platform.txt` from the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV).
+- ESP32-DIV sketch, [library ZIP](https://github.com/cifertech/ESP32-DIV/tree/main/Libraries), and [platform.txt](https://github.com/cifertech/ESP32-DIV/tree/main/Flash%20File) from the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV).
 
 ### Steps
 1. **Install Arduino IDE and ESP32 Board Package**:
