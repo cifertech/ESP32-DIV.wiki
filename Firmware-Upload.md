@@ -78,8 +78,9 @@ Use the Espressif Flash Download Tool to upload firmware via USB. This is great 
 4. **Configure Flash Settings**:
    - Select **ESP32** chip type and **Developer Mode** or **Download Mode**.
    - Load the `.bin` file, set flash offset to `0x1000`.
-   - Set **SPI Speed** to 40 MHz, **SPI Mode** to DIO, **Flash Size** to 4MB or 16MB (per your device).
-   - Check the `.bin` file box.
+   - Load the `.partitions` file, set flash offset to `0x8000`.
+   - Set **SPI Speed** to 40 MHz, **SPI Mode** to DIO.
+   - Check the `.bin` and `.partitions` file boxes.
 
 5. **Flash the Firmware**:
    - Click **START**. Wait for “FINISH” or “Download Complete” (1-2 minutes).
