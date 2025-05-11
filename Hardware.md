@@ -13,9 +13,15 @@ The **ESP32-DIV** is a compact yet powerful device, built from two main sections
 - **ILI9341 TFT Display**: 2.4-inch screen for user interface and real-time data visualization.
 - **Push Buttons**: For navigating menus and interacting with the device.
 
+![image](https://github.com/user-attachments/assets/6507767e-9595-4235-a159-8cae16e65973)
+
+
 ## 🛡️ Shield
 - **3 x NRF24 Modules**: Enable 2.4GHz operations, including scanning, jamming, and protocol analysis.
 - **CC1101 Module**: Sub-GHz transceiver for replay attacks, jamming, and signal capture.
+
+![image](https://github.com/user-attachments/assets/f8e3c49c-a6a0-4721-996d-f52f6dc5ffec)
+
 
 ---
 *For connection details, see the [Schematics](Schematics) page. Get your device running with the [Firmware Upload Guide](Firmware-Upload-Guide).*
