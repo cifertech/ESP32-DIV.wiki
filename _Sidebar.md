@@ -1,5 +1,3 @@
-# ESP32-DIV Wiki Navigation
-
 - **[Home](Home)**
 - **[Introduction](Introduction)**  
   Learn about the ESP32-DIV project and its evolution.
@@ -9,7 +7,7 @@
   Details on the Main Board and Shield components.
 - **[Schematics](Schematics)**  
   Connection diagrams for ESP32 and modules.
-- **[Firmware Upload Guide](Firmware-Upload-Guide)**  
+- **[Firmware Upload Guide](Firmware-Upload)**  
   Upload firmware via OTA, Flash Tool, or Arduino IDE.
 - **[Contributing](Contributing)**  
   How to contribute to the project.
