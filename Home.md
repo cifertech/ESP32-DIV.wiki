@@ -11,7 +11,6 @@ Welcome to the official Wiki for **ESP32-DIV**, a powerful open-source multi-ban
 - [Schematics](Schematics)
 - [Firmware Upload Guide](Firmware-Upload-Guide)
 - [Contributing](Contributing)
-- [License](License)
 
 ## Getting Started
 To dive into the ESP32-DIV, visit the [ESP32-DIV GitHub repository](https://github.com/your-repo-link/esp32-div) for code, schematics, and documentation. Start with the [Introduction](Introduction) to learn about the project’s evolution, then check the [Firmware Upload Guide](Firmware-Upload-Guide) to set up your device.
