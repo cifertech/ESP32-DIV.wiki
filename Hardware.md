@@ -10,7 +10,7 @@ The **ESP32-DIV** is a compact yet powerful device, built from two main sections
 - **SD Card Slot**: Stores captured signals, logs, and configurations.
 - **ESP32-U (16MB)**: The core microcontroller with Wi-Fi and BLE capabilities, featuring 16MB flash memory.
 - **Antenna Connector**: Supports external antennas for enhanced signal range.
-- **ILI9341 TFT Display**: 2.4-inch screen for user interface and real-time data visualization.
+- **ILI9341 TFT Display**: 2.8-inch screen for user interface and real-time data visualization.
 - **Push Buttons**: For navigating menus and interacting with the device.
 
 ![image](https://github.com/user-attachments/assets/6507767e-9595-4235-a159-8cae16e65973)
