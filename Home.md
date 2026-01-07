@@ -1,19 +1,33 @@
 # ESP32-DIV Wiki
 
-Welcome to the official Wiki for **ESP32-DIV**, a powerful open-source multi-band wireless toolkit built on the ESP32 microcontroller! Designed for wireless testing, signal analysis, and protocol exploration, the ESP32-DIV supports Wi-Fi, Bluetooth Low Energy (BLE), 2.4GHz, and Sub-GHz frequencies. Whether you're a cybersecurity enthusiast, a wireless tech hobbyist, or an IoT developer, this project offers a versatile platform for your experiments.
+Welcome to the official Wiki for **ESP32-DIV** — an open-source, multi-band wireless platform built around the **ESP32-S3**.  
 
-⚠️ **Disclaimer**: This project is for **educational and research purposes only**. Do not use it for malicious activities or unauthorized access.
+ESP32-DIV is made for **wireless analysis, protocol exploration, and hands-on experimentation** across **Wi-Fi, BLE, 2.4 GHz, Sub-GHz, and IR**.  
+It’s a **modular platform** that grows through firmware updates, hardware revisions, and expansion shields.
+
+> ⚠️ **For educational and research use only.**  
+Wireless regulations vary by country. You are responsible for compliance. Do not use for unauthorized access or attacks.
+
+---
 
 ## Table of Contents
-- [Introduction](Introduction)
-- [Features](Features)
-- [Hardware](Hardware)
-- [Schematics](Schematics)
-- [Firmware Upload Guide](Firmware-Upload-Guide)
-- [Contributing](Contributing)
+
+- [Introduction](Introduction) — Project overview and evolution  
+- [Features](Features) — Firmware capabilities by protocol and frequency  
+- [Hardware](Hardware) — Core and shield design, components, architecture  
+- [Schematics](Schematics) — PCB diagrams and reference material  
+- [Firmware Upload Guide](Firmware-Upload-Guide) — How to build, flash, and update  
+- [Contributing](Contributing) — Submit code, hardware, or documentation improvements  
+
+---
 
 ## Getting Started
-To dive into the ESP32-DIV, visit the [ESP32-DIV GitHub repository](https://github.com/your-repo-link/esp32-div) for code, schematics, and documentation. Start with the [Introduction](Introduction) to learn about the project’s evolution, then check the [Firmware Upload Guide](Firmware-Upload-Guide) to set up your device.
+
+**ESP32-DIV GitHub Repository:**  
+https://github.com/cifertech/ESP32-DIV  
+
+Inside you’ll find firmware, schematics, PCBs, and build tools.  
+New? Start with **Introduction**, check **Hardware**, then follow **Firmware Upload Guide**.
 
 ---
 *Project created by [CiferTech](https://cifertech.net/). Follow for updates and more open-source projects!*
