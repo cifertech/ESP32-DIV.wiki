@@ -1,27 +1,73 @@
 # Hardware of ESP32-DIV
 
-The **ESP32-DIV** is a compact yet powerful device, built from two main sections: the **Main Board** and the **Shield**. Together, they enable Wi-Fi, BLE, 2.4GHz, and Sub-GHz operations. Below is a breakdown of the hardware components.
-
-## 🛠️ Main Board
-- **LF33**: Voltage regulator providing a stable 3.3V supply for reliable operation.
-- **TP4056**: Lithium battery charger with built-in protection for safe battery management.
-- **CP2102**: USB-to-serial converter for flashing firmware and serial communication.
-- **PCF8574**: I/O expander to manage multiple button inputs for user interaction.
-- **SD Card Slot**: Stores captured signals, logs, and configurations.
-- **ESP32-U (16MB)**: The core microcontroller with Wi-Fi and BLE capabilities, featuring 16MB flash memory.
-- **Antenna Connector**: Supports external antennas for enhanced signal range.
-- **ILI9341 TFT Display**: 2.8-inch screen for user interface and real-time data visualization.
-- **Push Buttons**: For navigating menus and interacting with the device.
-
-![image](https://github.com/user-attachments/assets/6507767e-9595-4235-a159-8cae16e65973)
-
-
-## 🛡️ Shield
-- **3 x NRF24 Modules**: Enable 2.4GHz operations, including scanning, jamming, and protocol analysis.
-- **CC1101 Module**: Sub-GHz transceiver for replay attacks, jamming, and signal capture.
-
-![image](https://github.com/user-attachments/assets/f8e3c49c-a6a0-4721-996d-f52f6dc5ffec)
-
+ESP32-DIV v2 is designed around a **stable core board** and an **expandable shield**, keeping the system modular, thin, and reliable.  
+The main board handles essential power, storage, UI, and processing, while the shield provides expansion points for external modules.
 
 ---
-*For connection details, see the [Schematics](Schematics) page. Get your device running with the [Firmware Upload Guide](Firmware-Upload-Guide).*
+
+## 🛠️ Main Board
+
+The main board focuses on stability and core functionality:
+
+- **ESP32-S3**  
+  The main microcontroller. Fixes previous pin conflicts, improves USB support, and allows future expansions.
+
+- **IP5306 Power Management IC**  
+  Manages battery charging and boost conversion, providing stable operation under load.
+
+- **Battery Voltage Divider**  
+  Monitors battery voltage.
+
+- **CP2102 USB-to-Serial Converter**  
+  Handles firmware flashing and serial communication.
+
+- **SD Card Slot**  
+  Stores logs, scripts, and configurations.
+
+- **ILI9341 TFT Display (2.8")**  
+  Main interface display.
+
+- **Soft Tactile Buttons**  
+  Reliable low-profile switches for user interaction.
+
+- **Buzzer**  
+  Optional audio feedback.
+
+- **4× WS2812 NeoPixels**  
+  Visual status indicators.
+
+- **External Antenna Connector**  
+  Supports flexible antenna setups for improved range.
+
+---
+
+## 🛡️ Shield (Expansion Board)
+
+The shield is modular and designed for external modules.  
+
+- **3 × NRF24 Modules** – Dedicated for 2.4GHz operations.  
+- **CC1101 Sub-GHz Transceiver** – For Sub-GHz connectivity.  
+- **Multiple Antennas** – Separate antennas for different bands.  
+- **Infrared Circuitry** – For IR input/output operations.
+
+### 🧩 Shield Interface
+
+ESP32-DIV v2 uses **pogo-pin headers** for shield connection:
+
+- Thin stacking without bulky connectors  
+- Clean electrical contact  
+- Easy shield replacement and expansion
+
+---
+
+## 📐 Design Notes
+
+- Core board is **stable by design** (for now) 
+- Shield is **modular and replaceable**  
+- Thin, stackable form factor using pogo pins  
+- All components are exposed and hackable  
+
+---
+
+*For wiring and pin assignments, see the [Schematics](Schematics) page.  
+To flash firmware, follow the [Firmware Upload Guide](Firmware-Upload-Guide).*
