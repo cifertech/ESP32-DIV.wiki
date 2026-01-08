@@ -16,8 +16,8 @@ Wireless regulations vary by country. You are responsible for compliance. Do not
 - [Features](Features) — Firmware capabilities by protocol and frequency  
 - [Hardware](Hardware) — Core and shield design, components, architecture  
 - [Schematics](Schematics) — PCB diagrams and reference material  
-- [Firmware Upload Guide](Firmware-Upload-Guide) — How to build, flash, and update  
-- [Contributing](Contributing) — Submit code, hardware, or documentation improvements  
+- [Firmware Upload Guide](Firmware-Upload) — How to build, flash, and update  
+- [Contributing](Contribute) — Submit code, hardware, or documentation improvements  
 
 ---
 
