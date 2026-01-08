@@ -200,7 +200,7 @@ Compile and upload the ESP32-DIV sketch for customization.
    - Open the `.ino` file from the repository
 
 5. **Configure Arduino IDE**
-   - Board: **ESP32 Dev Module**
+   - Board: **ESP32 S3 Dev Module**
    - Select correct **Port**
    - **Partition Scheme: Minimal SPIFFS**
    - Flash Size according to your hardware
