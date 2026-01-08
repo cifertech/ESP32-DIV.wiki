@@ -39,6 +39,11 @@ The main board focuses on stability and core functionality:
 - **External Antenna Connector**  
   Supports flexible antenna setups for improved range.
 
+<div align="center"> 
+  <img src="https://github.com/user-attachments/assets/0aeca1bb-9023-43a0-9f62-f89ced53098f" alt="screenshot" width="Auto" height="Auto" />
+</div>
+
+
 ---
 
 ## 🛡️ Shield (Expansion Board)
@@ -57,6 +62,10 @@ ESP32-DIV v2 uses **pogo-pin headers** for shield connection:
 - Thin stacking without bulky connectors  
 - Clean electrical contact  
 - Easy shield replacement and expansion
+
+<div align="center"> 
+  <img src="https://github.com/user-attachments/assets/bbfa2c55-02e0-4795-b003-fde06f2d64d9" alt="screenshot" width="Auto" height="Auto" />
+</div>
 
 ---
 
