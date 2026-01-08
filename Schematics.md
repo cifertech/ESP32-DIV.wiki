@@ -2,33 +2,655 @@
 
 The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller for its wireless capabilities. Below are the key connections. Refer to the [ESP32-DIV GitHub repository](https://github.com/your-repo-link/esp32-div) for detailed schematic files.
 
+
+<div>&nbsp;</div>
+
 ## ⚙️ TFT Display + ESP32
-![image](https://github.com/user-attachments/assets/66e5231e-aa6c-468a-8240-58b20c0e1869)
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32-S3 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">TFT Pin</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 36</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SCK / CLK</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Clock</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 35</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MOSI / SDI / DIN</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Input</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 37</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MISO / SDO</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Output</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 17</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CS</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 16</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">DC / RS</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Data / Command</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">EN/RESET</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">RESET</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Display Reset</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 7</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">BL / LED</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Backlight Control
+                    <br>(SI2302)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+</div>
 
 - **ILI9341 TFT Display**: Connected to the ESP32 for the user interface.
 - **LED Backlight Control**: Managed via a transistor switch (Q3, 8050) with a 1kΩ resistor (R26) at the base. Supports PWM for brightness adjustment if implemented.
 
+<div>&nbsp;</div>
+
 ## 🖥️ XPT2046 + ESP32
-![image](https://github.com/user-attachments/assets/54893eb8-e3a1-433a-956e-48113d2d76e1)
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32-S3 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">XPT2046 Pin</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 36</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">T_CLK / SCK</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Clock</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 35</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">T_DIN / MOSI</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Input</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 37</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">T_DO / MISO</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Output</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 18</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">T_CS</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Touch Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">-</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">T_IRQ</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Touch Interrupt / Pen Detect</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+</div>
 
 - **XPT2046**: Touch controller for the TFT display, interfaced with the ESP32 for touch input.
 
+<div>&nbsp;</div>
+
 ## 📡 NRF24 Modules - Connections to ESP32
-![image](https://github.com/user-attachments/assets/34f58d4e-a3f3-4f6e-aaeb-c8ca8a012415)
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">NRF24 PIN</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">DESCRIPTION</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 12</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SCK</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Clock (Shared)</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 11</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MOSI</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Input (Shared)</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 13</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MISO</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Output (Shared)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 4</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CSN (NRF24 #1)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 15</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CE (NRF24 #1)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Enable</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 48</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CSN (NRF24 #2)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 47</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CE (NRF24 #2)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Enable</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 21</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CSN (NRF24 #3)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 14</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CE (NRF24 #3)</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Enable</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td spellcheck="true" class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply (3.3V ONLY)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+</div>
 
 - **3 x NRF24 Modules**: Connected to the ESP32 for 2.4GHz operations (scanning, jamming, etc.). Each module uses SPI pins for communication.
 
+<div>&nbsp;</div>
+
 ## 📻 CC1101 Sub-GHz Transceiver - Connections to ESP32
-![image](https://github.com/user-attachments/assets/383f6da3-4117-4f3c-8c0f-c2b117bcdd22)
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">CC1101 Pin</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 12</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SCK</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Clock</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 11</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MOSI</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Input</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 13</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MISO</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Output</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 5</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CSN / CS</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 6</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GDO0</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">General Digital Output / Interrupt</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 3</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GDO2</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">General Digital Output</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply (3.3V ONLY)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+</div>
 
 - **CC1101 Module**: Connected to the ESP32 via SPI for Sub-GHz signal capture, replay, and jamming.
 
+<div>&nbsp;</div>
+
 ## 💾 SD Card - Connections to ESP32
-![image](https://github.com/user-attachments/assets/426ed6a4-c4c7-4e62-9fd4-e20b48e93400)
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">SD Card Pin</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 12</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SCK / CLK</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Clock</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 11</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MOSI / DI</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Input</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 13</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">MISO / DO</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SPI Data Output</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 10</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">CS</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Chip Select</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 38</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Detect pin /&nbsp;CD</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SD card detect pin</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td spellcheck="true" class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply (3.3V)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+</div>
 
 - **SD Card Slot**: Interfaced with the ESP32 via SPI for storing signals, logs, and firmware files.
 
-**Note**: Exact pin assignments (e.g., SPI MOSI, MISO, SCK) depend on the firmware configuration. Check the repository’s schematic files or source code for precise mappings.
+<div>&nbsp;</div>
+
+## 📤 IR → ESP32 - Connections to ESP32
+- **IR Receiver → ESP32**
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">IR RECEIVER PIN</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 21</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">OUT</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">IR Signal Output</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">3.3V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">VCC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Power Supply</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+</div>
+
+<div>&nbsp;</div>
+
+- **IR Transmitter (BC847) → ESP32**
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">BC847 / IR PIN</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 14</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">BC847 BASE</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">IR Signal (via 220R Base Resistor)</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GND</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">BC847 EMITTER</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Ground</td>
+                <!--]-->
+            </tr>
+            <tr class=" py-1" style="">
+                <td spellcheck="true" class=" py-1 border  border-gray-300 text-center  p-4">5V</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">IR LED ANODE</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">IR LED Power (with 220R Resistor)</td>
+            </tr>
+            <tr class=" py-1" style="">
+                <td class=" py-1 border  border-gray-300 text-center  p-4">BC847 COLLECTOR</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">IR LED CATHODE</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Low-Side Switching</td>
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+</div>
+
+<div>&nbsp;</div>
+
+## 🔊 Buzzer - Connections to ESP32
+- **Buzzer → ESP32**
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">BUZZER PIN</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 2</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">SIGNAL</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">PWM / Tone Output</td>
+                <!--]-->
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+</div>
+
+<div>&nbsp;</div>
+
+## 🚨 NeoPixel - Connections to ESP32
+- **NeoPixel (WS2812) → ESP32**
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">NEOPIXEL PIN</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 1</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">DIN</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">NeoPixel Data Input</td>
+                <!--]-->
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+    <grammarly-extension-vbars data-grammarly-shadow-root="true" class="dnXmp" style="display: contents; --rem: 16;"></grammarly-extension-vbars>
+</div>
+
+<div>&nbsp;</div>
+
+## 🔋 Battery Voltage Divider - Connections to ESP32
+- **Battery Voltage Divider → ESP32**
+
+<div class="relative overflow-hidden shadow-md rounded-lg">
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <grammarly-extension data-grammarly-shadow-root="true" class="dnXmp" style="position: absolute; top: 0px; left: 0px; pointer-events: none; --rem: 16;"></grammarly-extension>
+    <table class="table-fixed w-full text-left">
+        <thead class="uppercase bg-[#FF8200] text-[#2c2e32]" style="background-color: rgb(255, 130, 0); color: rgb(44, 46, 50);">
+            <tr>
+                <!--[-->
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">ESP32 GPIO</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">SIGNAL</td>
+                <td class="py-2 border  border-gray-300 text-center font-bold p-4">Description</td>
+                <!--]-->
+            </tr>
+        </thead>
+        <tbody class="bg-white text-gray-500 bg-[#1e1e1e] text-[#FF8200]" style="background-color: rgb(30, 30, 30); color: rgb(255, 130, 0);">
+            <!--[-->
+            <tr class=" py-1" style="">
+                <!--[-->
+                <td class=" py-1 border  border-gray-300 text-center  p-4">GPIO 2</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">ADC</td>
+                <td class=" py-1 border  border-gray-300 text-center  p-4">Battery Voltage Sense (via Divider)</td>
+                <!--]-->
+            </tr>
+            <!--]-->
+        </tbody>
+    </table>
+</div>
+
 
 ---
 *Build or troubleshoot your ESP32-DIV with these connections. See the [Hardware](Hardware) page for component details or the [Firmware Upload Guide](Firmware-Upload-Guide) for setup.*
