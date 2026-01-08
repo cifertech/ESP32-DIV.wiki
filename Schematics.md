@@ -1,6 +1,6 @@
 # Schematics of ESP32-DIV
 
-The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller for its wireless capabilities. Below are the key connections. Refer to the [ESP32-DIV GitHub repository](https://github.com/your-repo-link/esp32-div) for detailed schematic files.
+The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller for its wireless capabilities. Below are the key connections. Refer to the [ESP32-DIV GitHub repository](https://github.com/cifertech/ESP32-DIV/tree/main/Schematic) for detailed schematic files.
 
 
 <div>&nbsp;</div>
