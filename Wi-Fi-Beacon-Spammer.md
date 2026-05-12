@@ -18,10 +18,6 @@ Transmits **802.11 beacon frames** advertising SSIDs (custom list, random names,
 - Generates **continuous Wi-Fi transmissions**; device may warm up.
 - In crowded spectrum, this affects **shared 2.4 / 5 GHz** bands—use in a **shielded lab** when possible.
 
-## Legal
-
-Transmitting Wi-Fi frames must comply with **local regulations** (ERP, duty cycle, band). Only use on **your own** lab hardware and spectrum allocations.
-
 ---
 
 [← Wi-Fi tools](Home#wi-fi-tools) · [Home](Home)
