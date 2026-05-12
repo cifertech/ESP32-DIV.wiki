@@ -14,10 +14,6 @@ Sends **802.11 management frames** (deauthentication / disassociation style atta
 4. **Stop** the attack before leaving the screen.
 5. Exit with on-screen **back / exit** or **Select** per your firmware build.
 
-## Legal — read carefully
-
-**Unauthorized deauth against third-party networks is illegal** in most jurisdictions (computer misuse, interference, etc.). This feature exists for **certified penetration testing**, **your own equipment**, and **learning** in isolated environments.
-
 ---
 
 [← Wi-Fi tools](Home#wi-fi-tools) · [Home](Home)
