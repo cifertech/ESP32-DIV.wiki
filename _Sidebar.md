@@ -9,8 +9,8 @@
 * [Features](Features)
 * [Hardware](Hardware)
 * [Schematics](Schematics)
-* [Firmware Upload Guide](Firmware-Upload-Guide)
-* [Contributing](Contributing)
+* [Firmware Upload Guide](Firmware-Upload)
+* [Contributing](Contribute)
 
 ### Using the device
 
