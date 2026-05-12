@@ -17,10 +17,6 @@ Shows **real-time activity across Wi-Fi channels** (waterfall-style visualizatio
 - Use a clear line of sight to access points for more representative patterns.
 - If your board has an **external antenna** connector, a matched antenna can improve reception.
 
-## Legal and ethics
-
-Use only on **networks you own** or are **authorized** to measure. Passive channel monitoring is still subject to local radio and privacy rules.
-
 ---
 
 [← Wi-Fi tools](Home#wi-fi-tools) · [Home](Home)
