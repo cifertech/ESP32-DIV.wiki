@@ -25,7 +25,7 @@
 * [SubGHz](Menu-SubGHz)
 * [Tools](Menu-Tools)
 * [Settings](Menu-Settings)
-* [About](Menu-About)
+* About
 
 ### Feature index
 
