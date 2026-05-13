@@ -652,5 +652,40 @@ The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller 
 </div>
 
 
+<div>&nbsp;</div>
+
+## 🧲 PN532 RFID/NFC → ESP32 (SPI)
+
+**Library:** Adafruit PN532 (`rfid.cpp`). SPI is shared with other peripherals on the same clock/data lines; **PN532 uses its own chip select (`PN532_SS`)**.
+
+| ESP32 GPIO | PN532 pin | Description |
+| ---------- | --------- | ----------- |
+| GPIO 12 | SCK | SPI clock (`PN532_SCK`) |
+| GPIO 11 | MISO | SPI MISO (`PN532_MISO`) |
+| GPIO 13 | MOSI | SPI MOSI (`PN532_MOSI`) |
+| GPIO 4 | SS / CS | Chip select (`PN532_SS`) |
+| 3.3V | VCC | Power |
+| GND | GND | Ground |
+
+**Build-time overrides:** `PN532_SCK`, `PN532_MISO`, `PN532_MOSI`, `PN532_SS`
+
+> **Note (shared SPI):** On ESP32-DIV, SD card and CC1101 typically use **SCK 12, MOSI 11, MISO 13** on the same bus. Wire the PN532 to those **physical** MOSI/MISO/SCK lines; if your copper matches the stock wiki, `PN532_MOSI` / `PN532_MISO` should match **11 = MOSI, 13 = MISO** regardless of label order in a given snippet—verify against your schematic.
+
+<div>&nbsp;</div>
+
+## 🛰️ Neo-6M GPS → ESP32 (UART)
+
+**Defaults:** `HardwareSerial` **UART2**, **9600 8N1** (`GPS_UART_NUM`, `GPS_UART_BAUD` in `gps.cpp`).
+
+| ESP32 GPIO | GPS module | Description |
+| ---------- | ---------- | ----------- |
+| GPIO 47 | Module **TX** → ESP **RX** | NMEA input (`GPS_UART_RX`) |
+| GPIO 48 | Module **RX** ← ESP **TX** | Optional commands (`GPS_UART_TX`) |
+| 3.3V or 5V | VCC | Per module rating |
+| GND | GND | Ground |
+
+**Build-time overrides:** `GPS_UART_RX`, `GPS_UART_TX`, `GPS_UART_NUM`, `GPS_UART_BAUD`
+
+
 ---
 *Build or troubleshoot your ESP32-DIV with these connections. See the [Hardware](Hardware) page for component details or the [Firmware Upload Guide](Firmware-Upload-Guide) for setup.*
