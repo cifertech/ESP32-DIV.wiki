@@ -27,12 +27,7 @@
 * [Settings](Menu-Settings)
 * About
 
-### Feature index
-
-* [All topics (Home)](Home)
-
 ### Resources
 
 * [ESP32-DIV repository](https://github.com/cifertech/ESP32-DIV)
 * [Releases](https://github.com/cifertech/ESP32-DIV/releases)
-* [Wiki Markdown in the repo](https://github.com/cifertech/ESP32-DIV/tree/main/wiki)
