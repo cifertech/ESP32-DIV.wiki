@@ -667,6 +667,9 @@ The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller 
 | 3.3V | VCC | Power |
 | GND | GND | Ground |
 
+<img width="856" height="856" alt="schematic-pn532" src="https://github.com/user-attachments/assets/2457db2b-ad1e-42d4-9f88-77ea3fe276ab" />
+
+
 **Build-time overrides:** `PN532_SCK`, `PN532_MISO`, `PN532_MOSI`, `PN532_SS`
 
 > **Note (shared SPI):** On ESP32-DIV, SD card and CC1101 typically use **SCK 12, MOSI 11, MISO 13** on the same bus. Wire the PN532 to those **physical** MOSI/MISO/SCK lines; if your copper matches the stock wiki, `PN532_MOSI` / `PN532_MISO` should match **11 = MOSI, 13 = MISO** regardless of label order in a given snippet—verify against your schematic.
@@ -683,6 +686,10 @@ The **ESP32-DIV** integrates multiple components with the ESP32 microcontroller 
 | GPIO 48 | Module **RX** ← ESP **TX** | Optional commands (`GPS_UART_TX`) |
 | 3.3V or 5V | VCC | Per module rating |
 | GND | GND | Ground |
+
+
+<img width="856" height="856" alt="schematic-neo6m" src="https://github.com/user-attachments/assets/3aa4b28a-5e1d-4425-b14c-3a295e70c34f" />
+
 
 **Build-time overrides:** `GPS_UART_RX`, `GPS_UART_TX`, `GPS_UART_NUM`, `GPS_UART_BAUD`
 
