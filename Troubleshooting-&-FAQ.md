@@ -1,3 +1,8 @@
+## 🛠️ Troubleshooting & FAQ
+
+A quick reference for the most common issues reported by the community. If your problem isn't listed here, please [open an issue](https://github.com/cifertech/ESP32-DIV/issues).
+
+---
 ### 📡 Wi-Fi
 
 **Q: Wi-Fi Scanner shows no networks or crashes on v1.53+**
