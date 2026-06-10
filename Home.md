@@ -18,6 +18,7 @@ Wireless regulations vary by country. You are responsible for compliance. Do not
 - [Schematics](Schematics) — PCB diagrams and reference material  
 - [Firmware Upload Guide](Firmware-Upload) — How to build, flash, and update  
 - [Contributing](Contribute) — Submit code, hardware, or documentation improvements  
+- [Troubleshooting & FAQ](Troubleshooting-&-FAQ) — A quick reference for the most common issues reported by the community 
 
 ---
 
