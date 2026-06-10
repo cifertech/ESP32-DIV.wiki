@@ -63,3 +63,7 @@
 
 **Q: Card Reader shows "No card detected" even when a card is present**
 > Ensure the card is held **flat and still** within 2–3 cm of the antenna. High-frequency interference from nearby Wi-Fi or BLE activity can reduce read range — try disabling other active scans temporarily.
+
+---
+
+Troubleshooting content contributed by [@pangerlkr](https://github.com/pangerlkr)
