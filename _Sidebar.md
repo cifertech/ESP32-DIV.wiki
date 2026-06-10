@@ -11,6 +11,7 @@
 * [Schematics](Schematics)
 * [Firmware Upload Guide](Firmware-Upload)
 * [Contributing](Contribute)
+* [Troubleshooting & FAQ](Troubleshooting-&-FAQ)
 
 ### Using the device
 
